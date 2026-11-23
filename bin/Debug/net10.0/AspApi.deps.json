@@ -8,6 +8,7 @@
     ".NETCoreApp,Version=v10.0": {
       "AspApi/1.0.0": {
         "dependencies": {
+          "MediatR": "15.0.0",
           "Microsoft.AspNetCore.Authentication.JwtBearer": "10.0.15",
           "Microsoft.AspNetCore.OpenApi": "10.0.0",
           "Microsoft.EntityFrameworkCore.Design": "10.0.15",
@@ -25,6 +26,28 @@
             "assemblyVersion": "2.14.0.0",
             "fileVersion": "2.14.1.48190",
             "localPath": "Humanizer.dll"
+          }
+        }
+      },
+      "MediatR/15.0.0": {
+        "dependencies": {
+          "MediatR.Contracts": "2.0.1",
+          "Microsoft.IdentityModel.JsonWebTokens": "8.19.2"
+        },
+        "runtime": {
+          "lib/net10.0/MediatR.dll": {
+            "assemblyVersion": "15.0.0.0",
+            "fileVersion": "15.0.0.0",
+            "localPath": "MediatR.dll"
+          }
+        }
+      },
+      "MediatR.Contracts/2.0.1": {
+        "runtime": {
+          "lib/netstandard2.0/MediatR.Contracts.dll": {
+            "assemblyVersion": "2.0.1.0",
+            "fileVersion": "2.0.1.0",
+            "localPath": "MediatR.Contracts.dll"
           }
         }
       },
@@ -749,6 +772,20 @@
       "sha512": "sha512-lQKvtaTDOXnoVJ20ibTuSIOf2i0uO0MPbDhd1jm238I+U/2ZnRENj0cktKZhtchBMtCUSRQ5v4xBCUbKNmyVMw==",
       "path": "humanizer.core/2.14.1",
       "hashPath": "humanizer.core.2.14.1.nupkg.sha512"
+    },
+    "MediatR/15.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-ZVDHVA90YI6sur4BJrYguTbcyY4YxygrePQS9MMDxCytYCdyLYZlk1zv8ych/z550uJpOKDGVbWAIGQUaMDw8Q==",
+      "path": "mediatr/15.0.0",
+      "hashPath": "mediatr.15.0.0.nupkg.sha512"
+    },
+    "MediatR.Contracts/2.0.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-FYv95bNT4UwcNA+G/J1oX5OpRiSUxteXaUt2BJbRSdRNiIUNbggJF69wy6mnk2wYToaanpdXZdCwVylt96MpwQ==",
+      "path": "mediatr.contracts/2.0.1",
+      "hashPath": "mediatr.contracts.2.0.1.nupkg.sha512"
     },
     "Microsoft.AspNetCore.Authentication.JwtBearer/10.0.15": {
       "type": "package",

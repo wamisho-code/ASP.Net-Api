@@ -146,3 +146,6 @@ C:\Users\12404\Desktop\AspApi\obj\Debug\net10.0\refint\AspApi.dll
 C:\Users\12404\Desktop\AspApi\obj\Debug\net10.0\AspApi.pdb
 C:\Users\12404\Desktop\AspApi\obj\Debug\net10.0\AspApi.genruntimeconfig.cache
 C:\Users\12404\Desktop\AspApi\obj\Debug\net10.0\ref\AspApi.dll
+C:\Users\12404\Desktop\AspApi\obj\Debug\net10.0\AspApi.sourcelink.json
+C:\Users\12404\Desktop\AspApi\bin\Debug\net10.0\MediatR.dll
+C:\Users\12404\Desktop\AspApi\bin\Debug\net10.0\MediatR.Contracts.dll
