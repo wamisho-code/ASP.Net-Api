@@ -9,6 +9,7 @@ public class ObjectMappings
 {
     public static User ToUser( RegisterDto dto)
     {
+        
         return new User
         {
             FullName = dto.FullName.Trim(),

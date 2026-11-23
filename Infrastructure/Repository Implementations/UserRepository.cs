@@ -20,9 +20,9 @@ public class UserRepository:IUserRepository
         return "User Registered Successfully!";
     }
 
-    public  Task<bool> CheckUserByEmailAsync(string email)
+    public async Task<bool> CheckUserByEmailAsync(string email)
     {
-        return _context.Users.AnyAsync(u => u.Email == email);
+        return await _context.Users.AnyAsync(u => u.Email == email);
     }
 
     public async Task<User> GetUserById(int id)
