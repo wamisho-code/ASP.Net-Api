@@ -1,4 +1,5 @@
 using AspApi.DependencyInjection;
+using AspApi.Hubs;
 using AspApi.Seeder;
 
 var builder = WebApplication.CreateBuilder(args);
@@ -25,4 +26,5 @@ app.UseCors("NextJsPolicy");
 app.UseAuthentication();
 app.UseAuthorization();
 app.MapControllers();
+app.MapHub<CommentHub>("/hubs/comments");
 app.Run();

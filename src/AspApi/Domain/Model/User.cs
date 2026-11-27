@@ -15,4 +15,6 @@ public class User
     public Role Role { get; set; } = Role.USER;
     [JsonIgnore]
     public List<Blog> Blogs { get; set; } = new List<Blog>();
+
+    public List<Comment> Comments { get; set; } = new List<Comment>();
 }

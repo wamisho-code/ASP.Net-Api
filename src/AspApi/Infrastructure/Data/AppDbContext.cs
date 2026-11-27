@@ -10,6 +10,7 @@ public class AppDbContext:DbContext
     
     public DbSet<User> Users => Set<User>();
     public DbSet<Blog> BLogs => Set<Blog>();
+    public DbSet<Comment> Comments => Set<Comment>();
 
     protected override void OnModelCreating(ModelBuilder modelBuilder)
     {
@@ -30,6 +31,20 @@ public class AppDbContext:DbContext
                 .WithMany(u => u.Blogs)
                 .HasForeignKey(b => b.UserId)
                 .OnDelete(DeleteBehavior.Cascade);
+        });
+        modelBuilder.Entity<Comment>(e =>
+        {
+            e.Property(c => c.Content)
+                .IsRequired()
+                .HasMaxLength(600);
+            e.HasOne(c => c.Blog)
+                .WithMany(b => b.Comments)
+                .HasForeignKey(c => c.BlogId)
+                .OnDelete(DeleteBehavior.Cascade);
+            e.HasOne(c => c.User)
+                .WithMany(u => u.Comments)
+                .OnDelete(DeleteBehavior.Cascade)
+                .HasForeignKey(c => c.UserId);
         });
 
     }

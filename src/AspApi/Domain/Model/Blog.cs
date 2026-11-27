@@ -11,4 +11,6 @@ public class Blog
     public User User { get; set; } = null!;
     public DateTime CreatedAt { get; set; } = DateTime.UtcNow;
     public DateTime UpdatedAt { get; set; } = DateTime.UtcNow;
+    
+    public List<Comment> Comments { get; set; }= new List<Comment>();
 }

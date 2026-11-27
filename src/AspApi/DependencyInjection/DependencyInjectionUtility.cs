@@ -1,5 +1,6 @@
 ﻿using System.Text;
 using AspApi.Data;
+using AspApi.Infrastructure;
 using AspApi.Model;
 using AspApi.Repositories;
 using AspApi.Services;
@@ -16,6 +17,7 @@ public static class DependencyInjectionUtility
     {
         services.AddMediatR(cfg =>
             cfg.RegisterServicesFromAssembly(typeof(DependencyInjectionUtility).Assembly));
+        services.AddSignalR();
         return services;
     }
 
@@ -47,6 +49,8 @@ public static class DependencyInjectionUtility
         services.AddScoped<IUserRepository, UserRepository>();
         services.AddScoped<IBlogRepository, BlogRepository>();
         services.AddScoped<IPasswordHasher<User>, PasswordHasher<User>>();
+        services.AddScoped<ICommentNotifier, SignalRCommentNotifier>();
+        services.AddScoped<ICommentRepository, CommentRepository>();
         services.AddScoped<ITokenService, TokenService>();
         
         // 3. JWT Authentication

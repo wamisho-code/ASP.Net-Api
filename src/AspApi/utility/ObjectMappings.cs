@@ -74,6 +74,6 @@ public class ObjectMappings
     public static GetUserBlogsQuery ToUserBlogsQuery(int id)
     {
         return new GetUserBlogsQuery(id);
-
     }
+    
 }
